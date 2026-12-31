@@ -5,7 +5,7 @@ kind: story
 author:
   name: Albert Dugba
   github: albertdugba
-published: 2027-01-05
+published: 2026-12-31
 language: en
 ai: I wrote the first draft. AI tools helped write and polish some sections and ran the London test.
 ties: Paying Dekka customer, and a friend of someone on the team.
